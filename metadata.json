@@ -1,0 +1,6 @@
+{
+  "name": "FUTUREWAVE 2026",
+  "description": "Website pembelian tiket seminar kreatif, teknologi, dan budaya anak muda FUTUREWAVE 2026 dengan checkout interaktif dan e-tiket QR.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
